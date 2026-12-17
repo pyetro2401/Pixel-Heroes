@@ -9,11 +9,10 @@ jobs:
         with: {node-version: 20}
       - uses: actions/setup-java@v4
         with: {distribution: temurin, java-version: 17}
-      - uses: android-actions/setup-android@v3
       - run: npm install
       - run: npx cap add android
       - run: npx cap sync android
-      - name: Atualizar Gradle e Kotlin
+      - name: Atualizar Gradle
         run: |
           cd android
           sed -i 's#gradle-[0-9.]*-bin.zip#gradle-8.7-bin.zip#' gradle/wrapper/gradle-wrapper.properties
