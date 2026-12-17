@@ -1,0 +1,5 @@
+1. Crie um repositorio novo no GitHub (github.com/new).
+2. Envie TODOS os arquivos desta pasta, inclusive a pasta oculta .github.
+3. Abra a aba Actions, escolha "Build APK" e toque em Run workflow (ou ele roda sozinho ao enviar).
+4. Quando ficar verde (uns 5 minutos), abra a execucao e baixe "pixel-herois-apk" em Artifacts.
+5. Descompacte o zip, instale o app-debug.apk no Android (permita instalar de fontes desconhecidas).
